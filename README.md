@@ -1,11 +1,12 @@
 # 🚀 GGSP — Turn Your Google AI Pro Subscription Into a Local OpenAI Agentic API (Zero Extra API Bills!)
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=for-the-badge)](https://github.com/T77GHOIB/ggsp/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20macOS%20arm64-0078D6?style=for-the-badge)](https://github.com/T77GHOIB/ggsp/releases/latest)
 [![Built With](https://img.shields.io/badge/Built%20With-Rust%20%2B%20Tauri%20v2-DEA584?style=for-the-badge&logo=rust)](#why-ggsp)
 [![API](https://img.shields.io/badge/API-OpenAI%20Compatible-10A37F?style=for-the-badge)](#quick-start-60-seconds)
 [![Security](https://img.shields.io/badge/Bind-127.0.0.1%20Loopback%20Only-16A34A?style=for-the-badge)](#security--opsec-guarantees)
 [![Release](https://img.shields.io/badge/Release-v1.2.0-6366F1?style=for-the-badge)](https://github.com/T77GHOIB/ggsp/releases/latest)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F68%20Clean-16A34A?style=for-the-badge)](https://www.virustotal.com/gui/file/958c50d974da4a3809b46b738c2772134e713e04d648c46a4ad1e3ebd1b6eb45)
+[![VirusTotal Windows](https://img.shields.io/badge/VirusTotal%20Win64-0%2F68%20Clean-16A34A?style=for-the-badge)](https://www.virustotal.com/gui/file/958c50d974da4a3809b46b738c2772134e713e04d648c46a4ad1e3ebd1b6eb45)
+[![VirusTotal macOS](https://img.shields.io/badge/VirusTotal%20macOS-0%2F60%20Clean-16A34A?style=for-the-badge)](https://www.virustotal.com/gui/file/8ef247f7320364d266d9e8a783abf888b9e98dac5ae9ccfa4ebe728a57424ae5)
 
 > **Stop burning $100+/month on per-token LLM API bills when you already pay for Google AI Pro.**
 >
@@ -44,7 +45,7 @@ Most web-to-API proxies break mid-stream, choke on long histories, leak cookies,
 - 📊 **Live Quota, Multi-Account & Reasoning Effort Control**
   Monitor 5-hour & weekly usage windows in real time, switch between multiple isolated Google AI Pro profiles, and tune **3-level reasoning effort** (`low` / `medium` / `high`) on supported models.
 - 🪶 **Zero Dependencies, Truly Portable**
-  No Python, no Node.js, no Docker, no system-wide clutter. Runs straight out of the box on Windows 10/11.
+  No Python, no Node.js, no Docker, no system-wide clutter. Runs straight out of the box on Windows 10/11 and macOS Apple Silicon (M1–M4 / arm64).
 
 ---
 
@@ -55,6 +56,7 @@ Most web-to-API proxies break mid-stream, choke on long histories, leak cookies,
 | Platform | Asset | Size | SHA-256 | VirusTotal (`v1.2.0`) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Windows 10/11 (x64)** | [`gemini-web-proxy.exe`](https://github.com/T77GHOIB/ggsp/releases/download/v1.2.0/gemini-web-proxy.exe) | `23,867,392` bytes (`22.76 MiB`) | `958C50D974DA4A3809B46B738C2772134E713E04D648C46A4AD1E3EBD1B6EB45` | **`0/68`** ([Report](https://www.virustotal.com/gui/file/958c50d974da4a3809b46b738c2772134e713e04d648c46a4ad1e3ebd1b6eb45)) |
+| **macOS Apple Silicon (M1–M4 / `arm64`)** | [`GGSP_1.2.0_macos-arm64.dmg`](https://github.com/T77GHOIB/ggsp/releases/download/v1.2.0/GGSP_1.2.0_macos-arm64.dmg) | `8,640,928` bytes (`8.24 MiB`) | `8EF247F7320364D266D9E8A783ABF888B9E98DAC5AE9CCFA4EBE728A57424AE5` | **`0/60`** ([Report](https://www.virustotal.com/gui/file/8ef247f7320364d266d9e8a783abf888b9e98dac5ae9ccfa4ebe728a57424ae5)) |
 
 ### Verify Integrity & VirusTotal Results (`v1.2.0`)
 
@@ -63,12 +65,19 @@ Most web-to-API proxies break mid-stream, choke on long histories, leak cookies,
 Get-FileHash .\gemini-web-proxy.exe -Algorithm SHA256
 ```
 
-Expected checksum (also in [`SHA256SUMS.txt`](SHA256SUMS.txt) and [GitHub Release `v1.2.0`](https://github.com/T77GHOIB/ggsp/releases/tag/v1.2.0)):
-```text
-958C50D974DA4A3809B46B738C2772134E713E04D648C46A4AD1E3EBD1B6EB45  gemini-web-proxy.exe
+**macOS (Terminal):**
+```bash
+shasum -a 256 GGSP_1.2.0_macos-arm64.dmg
 ```
 
-- **VirusTotal Analysis (`v1.2.0`):** `0/68` security vendors flagged `gemini-web-proxy.exe` as malicious ([View Full VirusTotal Report](https://www.virustotal.com/gui/file/958c50d974da4a3809b46b738c2772134e713e04d648c46a4ad1e3ebd1b6eb45)).
+Expected checksums (also in [`SHA256SUMS.txt`](SHA256SUMS.txt) and [GitHub Release `v1.2.0`](https://github.com/T77GHOIB/ggsp/releases/tag/v1.2.0)):
+```text
+958C50D974DA4A3809B46B738C2772134E713E04D648C46A4AD1E3EBD1B6EB45  gemini-web-proxy.exe
+8EF247F7320364D266D9E8A783ABF888B9E98DAC5AE9CCFA4EBE728A57424AE5  GGSP_1.2.0_macos-arm64.dmg
+```
+
+- **VirusTotal Windows (`v1.2.0`):** `0/68` security vendors flagged `gemini-web-proxy.exe` as malicious ([View Full VirusTotal Report](https://www.virustotal.com/gui/file/958c50d974da4a3809b46b738c2772134e713e04d648c46a4ad1e3ebd1b6eb45)).
+- **VirusTotal macOS `arm64` (`v1.2.0`):** `0/60` security vendors flagged `GGSP_1.2.0_macos-arm64.dmg` as malicious ([View Full VirusTotal Report](https://www.virustotal.com/gui/file/8ef247f7320364d266d9e8a783abf888b9e98dac5ae9ccfa4ebe728a57424ae5)).
 
 ---
 
@@ -84,6 +93,17 @@ Expected checksum (also in [`SHA256SUMS.txt`](SHA256SUMS.txt) and [GitHub Releas
    - Starts the local OpenAI-compatible proxy on `http://127.0.0.1:8000/v1`
    - Auto-configures and launches **Goose Desktop** and/or **Goose Web UI** (plus an instant QR code if using **Tailscale**)
 
+### macOS (Apple Silicon / `arm64`)
+1. **Download & Open** [`GGSP_1.2.0_macos-arm64.dmg`](https://github.com/T77GHOIB/ggsp/releases/download/v1.2.0/GGSP_1.2.0_macos-arm64.dmg) and drag **Gemini Web Proxy.app** into **Applications**.
+2. **Clear Unsigned Quarantine Flag (First Launch Only):**
+   Because this community release is unsigned/unnotarized, run once in Terminal:
+   ```bash
+   xattr -cr "/Applications/Gemini Web Proxy.app"
+   ```
+3. **Launch GGSP** and choose your storage mode (`OS AppData`, `Portable ./data/`, or `Custom Folder`).
+4. **Sign In Safely & Launch:**
+   Create a profile under **Accounts & Profiles**, sign in to [gemini.google.com/app](https://gemini.google.com/app) in the isolated Chrome window, and hit **Full Auto Launch**.
+
 ### Connect Any OpenAI-Compatible Client
 
 Point your favorite IDE, CLI, or agent client (Goose, Cline, Open WebUI, Continue, custom scripts, etc.) to:
@@ -94,10 +114,17 @@ API Key  : <Your Local Proxy API Key shown in GGSP Dashboard>
 Endpoints: GET /v1/models | POST /v1/chat/completions | GET /health
 ```
 
-### Optional: Headless CLI Smoke Test (Windows)
+### Optional: Headless CLI Smoke Test
 Verify the binary boots cleanly, passes `/health` (`"version": "1.2.0"`), enforces auth (`401`), and shuts down gracefully without opening a GUI:
+
+**Windows:**
 ```cmd
 gemini-web-proxy.exe --smoke-test
+```
+
+**macOS:**
+```bash
+"/Applications/Gemini Web Proxy.app/Contents/MacOS/gemini-web-proxy" --smoke-test
 ```
 
 ---
@@ -109,7 +136,7 @@ GGSP was engineered with strict local-first security invariants:
 - **Strict Loopback Binding (`127.0.0.1` Only):** The OpenAI proxy never binds to `0.0.0.0`.
 - **Outbound Host Allowlist Firewall:** Every outbound request and HTTP redirect hop is validated against an official Google + loopback allowlist before leaving the process.
 - **Zero Browser SQLite Scraping:** Uses isolated browser profiles (`--user-data-dir`) and loopback-only CDP.
-- **User-Only File ACLs:** Local `.env` session snapshots and Goose `secrets.yaml` are locked down with user-only permissions (`icacls` on Windows).
+- **User-Only File ACLs:** Local `.env` session snapshots and Goose `secrets.yaml` are locked down with user-only permissions (`icacls` on Windows / `chmod 0600` on macOS).
 - **Automatic Secret Redaction:** Cookies, bearer tokens, CSRF/session tokens, and API keys are masked (`<REDACTED:len=N>`) across UI logs, exported `.txt` logs, and rotated `proxy_lastrun.log` files.
 - **Private Tailscale VPN by Default:** Remote Goose Web mode binds strictly to your private Tailnet IPv4 (`100.x.x.x`) and never invokes `tailscale funnel`.
 - **Clean Binary Distribution:** Zero hardcoded personal paths, cookies, or keys bundled inside the executable.
@@ -118,7 +145,7 @@ GGSP was engineered with strict local-first security invariants:
 
 ## 📋 Requirements
 
-- **OS:** Windows 10/11 (64-bit)
+- **OS:** Windows 10/11 (64-bit) or macOS 13+ (Apple Silicon / `arm64`)
 - **Browser:** Google Chrome or Microsoft Edge installed (for isolated profile sign-in & Level 3 CDP transport)
 - **Account:** Active Google account with Gemini Web access (Google AI Pro recommended for higher limits & Pro/effort models)
 - **Optional:** [Goose](https://block.github.io/goose/) (Desktop/CLI) & [Tailscale](https://tailscale.com/) for remote mobile/laptop access
