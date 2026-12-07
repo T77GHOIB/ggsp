@@ -2,18 +2,18 @@
 
 # 🚀 GGSP — Gemini Goose Studio Proxy
 
-### **Turn Your Google AI Pro Subscription Into a Local OpenAI Agentic API — Dual-Tier Headless CDP Transport, 3-Pillar Anti-Stall Engine, Native 4K Vision & 1-Click Goose + Tailscale Studio.**
+### **Turn Your Google AI Pro Subscription Into a Fast Local OpenAI Agentic API — Pro-NOC 3-Pillar Studio, Dual-Tier Headless CDP, Dynamic Gemini Web Skills, Chat Manager, Self-Healing SQLite WAL Telemetry & Multi-Instance Goose / T3 Code Orchestration.**
 
-[![Download v1.2.0](https://img.shields.io/badge/Download-v1.2.0_(Win64_%7C_macOS_arm64)-1f6feb?style=for-the-badge)](https://github.com/T77GHOIB/ggsp/releases/tag/v1.2.0)
-[![VirusTotal Win64 0/68](https://img.shields.io/badge/VirusTotal_Win64-0_%2F_68_Clean-2ea44f?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/958c50d974da4a3809b46b738c2772134e713e04d648c46a4ad1e3ebd1b6eb45)
-[![VirusTotal macOS 0/60](https://img.shields.io/badge/VirusTotal_macOS-0_%2F_60_Clean-2ea44f?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/8ef247f7320364d266d9e8a783abf888b9e98dac5ae9ccfa4ebe728a57424ae5)
+[![Download v1.3.0](https://img.shields.io/badge/Download-v1.3.0_(Win64_%7C_macOS_arm64)-1f6feb?style=for-the-badge)](https://github.com/T77GHOIB/ggsp/releases/tag/v1.3.0)
 [![Platform](https://img.shields.io/badge/Platform-Windows_x64_%7C_macOS_arm64-0078D6?style=for-the-badge)](#-download--installation)
 [![Built With](https://img.shields.io/badge/Built_With-Rust_%2B_Tauri_v2-DEA584?style=for-the-badge&logo=rust)](#-architecture--anti-stall-engine)
+[![Storage](https://img.shields.io/badge/Cache-Bundled_SQLite_WAL-0EA5E9?style=for-the-badge)](#-fresh-laptop-portability--self-healing-cache)
 [![Bind](https://img.shields.io/badge/Bind-127.0.0.1_Loopback_Only-16A34A?style=for-the-badge)](#-security-opsec--privacy-guarantees)
+[![License](https://img.shields.io/badge/License-MIT-64748B?style=for-the-badge)](#-license--disclaimer)
 
-**Native Rust + Tauri v2 Standalone Binaries (`0 / 68` Win64 · `0 / 60` macOS `arm64` VirusTotal Clean) · Dual-Tier Headless CDP + Pure-Rust HTTP/2 · Zero Extra API Bills · Zero SQLite Cookie Scraping · Zero Cloud Telemetry**
+**Native Rust + Tauri v2 Standalone Binaries (`v1.3.0`) · Dual-Tier Headless CDP + Pure-Rust HTTP/2 · Zero Extra API Bills · Zero External DB/Runtime Dependencies · Zero Cloud Telemetry**
 
-[⬇️ Download v1.2.0](https://github.com/T77GHOIB/ggsp/releases/tag/v1.2.0) · [Capabilities](#-key-capabilities-at-a-glance) · [Studio Views](#-studio-showcase--workspace-views) · [Anti-Stall Architecture](#-architecture--anti-stall-engine) · [Goose & Tailscale](#-goose-studio--mobile-tailscale-orchestration) · [SHA-256 & VirusTotal](#-verify-binary-integrity--virustotal-results)
+[⬇️ Download v1.3.0](https://github.com/T77GHOIB/ggsp/releases/tag/v1.3.0) · [What's New](#-whats-new-in-v130) · [Capabilities](#-key-capabilities-at-a-glance) · [Anti-Stall Architecture](#-architecture--anti-stall-engine) · [Goose & T3 Code](#-goose-t3-code--tailscale-orchestration) · [SHA-256 Verification](#-verify-binary-integrity)
 
 </div>
 
@@ -21,41 +21,52 @@
 
 ## 🔥 Why GGSP?
 
-Most web-to-API bridges break mid-stream, resend bloated ~15 KB tool prompts on every turn, trigger bot checks with synthetic TLS stacks, or force messy Python/Node environments. **GGSP (Gemini Goose Studio Proxy)** solves this in a **standalone Rust + Tauri v2 desktop binary** built for sustained autonomous agent sessions:
+Most web-to-API bridges stall mid-stream, resend bloated ~15–65 KB tool prompts on every turn, trigger bot checks with synthetic TLS stacks, overwrite sibling coding agent configs, or require fragile Python/Node setups. **GGSP (Gemini Goose Studio Proxy)** delivers a **zero-dependency Rust + Tauri v2 desktop studio and local OpenAI-compatible proxy** engineered for sustained autonomous coding workflows:
 
-- 🧠 **Dual-Tier Stealth Transport (`auto` / `cdp` / `http`):** Runs a persistent headless Chrome **CDP WebChannel (`processSession`)** bridge using your machine's authentic browser TLS/HTTP2 fingerprint, paired with a pure-Rust `rustls` HTTP/2 control plane and automatic fallback.
-- ⚡ **3-Pillar Anti-Stall & System Instructions (`v1.2.0`):** Combines **Stateful Multi-Turn Delta Sessions**, **Dynamic Custom Gem System Instructions** (never touching global Saved Info/Memory), and **`.txt` Long-Context Attachment Fallback** (`> 20,000` chars) so multi-step agent loops stay fast and resilient.
-- 🛠️ **Battle-Tested Agentic Tool-Calling & 1M Compaction:** Includes SSE `<tool_call>` holdback with inline-backtick prose protection, hallucinated post-tool cutoff, MCP tool-name prefix normalization, malformed JSON repair, 3-tier context compaction, and `<5 ms` local title generation.
-- 👁️ **Native 4K Multimodal Vision (Up to 64 MB Payloads):** Accepts high-resolution screenshots directly from **Goose** (`read_image`) or OpenAI vision clients with pure-Rust SHA-256 upload deduplication and `[cite: <filename>]` normalization.
-- 🦢 **1-Click Goose Studio + Private Tailscale Mobile QR Bridge:** Auto-configures **Goose Desktop** and **Goose Web UI** across **6 launch modes** with instant **Tailscale private VPN (`100.x.x.x`) QR pairing** — zero public port forwarding and zero `tailscale funnel`.
-- 🛡️ **Zero-Dependency Portability & Local-First OPSEC:** No Python, Docker, or runtime dependencies required; enforces strict loopback binding (`127.0.0.1`), outbound host allowlist verification, OS file ACL locks (`icacls` / `chmod 0600`), and automatic token redaction (`<REDACTED:len=N>`).
+- 🧠 **Dual-Tier Stealth Transport (`auto` / `cdp` / `http`):** Runs a persistent headless Chrome **CDP WebChannel (`processSession`)** bridge using your machine's authentic browser TLS/HTTP2 fingerprint, paired with a pure-Rust `rustls` HTTP/2 control plane, silent startup cookie auto-resync, and automatic fallback.
+- ⚡ **3-Pillar Anti-Stall Engine (`Delta` + Dynamic Gemini Web `Skills` + `.txt`):** Combines **Stateful Multi-Turn Delta Sessions** (`60%–91%` per-turn payload savings with in-place tab reuse), **Dynamic Gemini Web Skills** (`/customize/skills`, cutting Turn-1 inline composer payload by up to **85.7%**), and **`.txt` Long-Context Attachment Fallback** (`> 20,000` chars).
+- 🎛️ **Pro-NOC 3-Pillar Studio (9 Modular Pages + Headless Web Studio `/ui/`):** Full observability with live **ECharts** TTFT/TPS graphs, 5-hour & weekly quota tracking, **Gemini Web Chat Manager** (List / Rename / Bulk Delete), **1-Click Readiness Tester**, built-in **Chat Playground**, **Dependency Doctor + 1-Click Live CDP Self-Check**, and **5-Tab Harness Config Generator**.
+- 🛠️ **Hardened Agentic Tool-Calling & Instant Disconnect Abort:** Recovers Gemini 4.x `Malformed function call:` outputs (Variants 1 & 2) with 32-char UTF-8 holdback, cuts off hallucinated post-tool turns, aborts upstream CDP generation in `<1 ms` on client disconnect, and enforces zero-retry protection on HTTP `429` / `AUTH_REQUIRED`.
+- 🦢 **Non-Clobbering Multi-Proxy Goose, T3 Code & Tailscale QR:** Safely coexists alongside sibling local proxies (`gaistudio_pro`, `gccdp_colab`) by syncing only `custom_providers/gemini_web_pro.json` and scoped T3 Code caches (`acpRegistry_goose_gemini_web.json` + companion `acp-model-options-<sha256>.json`), with **6 Goose launch modes** and private Tailnet (`100.x.x.x`) QR pairing.
+- 🛡️ **Fresh-Laptop Ready & Local-First OPSEC:** Bundles SQLite directly (`rusqlite` WAL `geminiwebproxy_cache.db`, self-healing with `:memory:` fallback, zero secrets/raw prompts), enforces loopback-only binding (`127.0.0.1`), outbound host allowlist firewall, OS file ACL hardening (`icacls` / `chmod 0600`), and automatic runtime secret redaction.
+
+---
+
+## 🆕 What's New in `v1.3.0`
+
+- **Pro-NOC 3-Pillar Studio UI (9 Pages):** Modular navigation across **Gemini Web & CDP** (*Dashboard*, *Accounts & Chrome CDP*, *Model/Anti-Stall ALV Catalog*, *Gemini Chat Manager*), **Local API Gateway** (*OpenAI Proxy, Readiness Tester, Playground, 5-Tab Config Generator incl. Goose / T3 Code / OpenCode / cURL / Python SDK*), and **Global System** (*Logs & Telemetry with LiveLogViewer & rotated logs*, *Dependency Doctor + 1-Click CDP Self-Check*, *Studio Preferences with Dark/Light/System + 5 Accent Palettes + Density*, *About*).
+- **Dynamic Gemini Web Skills Migration (`/customize/skills`):** Updated Custom Gem offloading to Google's current Gemini Web Skills protocol (`full` + `tools_only` fallback) with TrustedHTML-safe editor clearing and in-place post-stop wind-down (`0` reloads / `0` stateful fallbacks).
+- **Gemini Web Chat Manager (`MaZiqc` / `MUAZcd` / `GzXR5e`):** Browse, search, filter pinned chats, inline-rename (updated to live `MUAZcd` RPC), and bulk-delete conversations with isolated background CDP tab fallback.
+- **Self-Healing SQLite WAL Cache (`geminiwebproxy_cache.db`):** Persistent per-profile telemetry (TTFT, TPS, token counters), discovery snapshots, and `Prune` / `Vacuum WAL` / `Clear` maintenance controls — zero collision with sibling proxies.
+- **Headless Mode (`--headless`) & Dual-Mode Web Studio:** Run GGSP headlessly with loopback-only CSRF-guarded Web Studio served at `http://127.0.0.1:8000/ui/` (`GET /ui` → `308 /ui/`).
+- **Non-Clobbering Goose & T3 Code Multi-Instance Sync:** Preserves global `active_provider` (opt-in toggle only) and updates strictly `gemini_web_pro` files and T3 Code scoped caches without touching sibling providers.
 
 ---
 
 ## ⬇️ Download & Installation
 
-**System Requirements:** Windows 10/11 (64-bit) with WebView2 (pre-installed on modern Windows) **or** macOS 13+ Apple Silicon (`arm64` / M1–M4), plus Google Chrome or Microsoft Edge for isolated profile sign-in and CDP transport.
+**System Requirements:** Windows 10/11 (64-bit) with WebView2 (pre-installed on modern Windows) **or** macOS 13+ Apple Silicon (`arm64` / M1–M4), plus Google Chrome or Microsoft Edge for isolated profile sign-in and headless CDP transport.
 
-### Windows 10 / 11 (x64)
-1. Download **`gemini-web-proxy.exe`** from [**GitHub Releases → `v1.2.0`**](https://github.com/T77GHOIB/ggsp/releases/tag/v1.2.0) and place it in any folder.
+### Windows 10 / 11 (`x64`)
+1. Download **`gemini-web-proxy.exe`** from [**GitHub Releases → `v1.3.0`**](https://github.com/T77GHOIB/ggsp/releases/tag/v1.3.0) and place it in any folder.
 2. Double-click **`gemini-web-proxy.exe`** and choose your storage mode on first launch (`OS AppData`, `Portable ./data/`, or `Custom Folder`).
-3. Open **Accounts & Profiles**, create a profile, sign in to [gemini.google.com/app](https://gemini.google.com/app) inside the isolated browser window, then click **Full Auto Launch**.
+3. Open **Accounts & Chrome CDP**, create a profile (or import-copy an existing isolated profile), sign in to [gemini.google.com/app](https://gemini.google.com/app) inside the isolated browser window, then click **Full Auto Launch**.
 
 ### macOS Apple Silicon (`arm64`)
-1. Download **`GGSP_1.2.0_macos-arm64.dmg`** from [**GitHub Releases → `v1.2.0`**](https://github.com/T77GHOIB/ggsp/releases/tag/v1.2.0), open it, and drag **Gemini Web Proxy.app** into **Applications**.
+1. Download **`GGSP_1.3.0_macos-arm64.dmg`** from [**GitHub Releases → `v1.3.0`**](https://github.com/T77GHOIB/ggsp/releases/tag/v1.3.0), open it, and drag **Gemini Web Proxy.app** into **Applications**.
 2. Clear the macOS quarantine attribute once in Terminal before first launch *(required for unsigned/unnotarized community builds)*:
    ```bash
    xattr -cr "/Applications/Gemini Web Proxy.app"
    ```
-3. Launch **Gemini Web Proxy.app**, select your storage mode, sign in inside **Accounts & Profiles**, and click **Full Auto Launch**.
+3. Launch **Gemini Web Proxy.app**, select your storage mode, sign in inside **Accounts & Chrome CDP**, and click **Full Auto Launch**.
 
-### 🔒 Verify Binary Integrity & VirusTotal Results
+### 🔒 Verify Binary Integrity
 
-| Release | Platform | File | Size | SHA-256 | VirusTotal |
+| Release | Platform | File | Size | SHA-256 | Checksum Lookup |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`v1.2.0`** *(Latest)* | **Windows 10/11 (`x64`)** | [`gemini-web-proxy.exe`](https://github.com/T77GHOIB/ggsp/releases/download/v1.2.0/gemini-web-proxy.exe) | `23,867,392` bytes (`22.76 MiB`) | `958C50D974DA4A3809B46B738C2772134E713E04D648C46A4AD1E3EBD1B6EB45` | [**`0 / 68` Clean**](https://www.virustotal.com/gui/file/958c50d974da4a3809b46b738c2772134e713e04d648c46a4ad1e3ebd1b6eb45) |
-| **`v1.2.0`** *(Latest)* | **macOS Apple Silicon (`arm64`)** | [`GGSP_1.2.0_macos-arm64.dmg`](https://github.com/T77GHOIB/ggsp/releases/download/v1.2.0/GGSP_1.2.0_macos-arm64.dmg) | `8,640,928` bytes (`8.24 MiB`) | `8EF247F7320364D266D9E8A783ABF888B9E98DAC5AE9CCFA4EBE728A57424AE5` | [**`0 / 60` Clean**](https://www.virustotal.com/gui/file/8ef247f7320364d266d9e8a783abf888b9e98dac5ae9ccfa4ebe728a57424ae5) |
-| **`v1.2.0`** | **Checksums** | [`SHA256SUMS.txt`](https://github.com/T77GHOIB/ggsp/releases/download/v1.2.0/SHA256SUMS.txt) | `180` bytes | — | — |
+| **`v1.3.0`** *(Latest)* | **Windows 10/11 (`x64`)** | [`gemini-web-proxy.exe`](https://github.com/T77GHOIB/ggsp/releases/download/v1.3.0/gemini-web-proxy.exe) | `30,203,392` bytes (`28.80 MiB`) | `F43CF295A6A04307E7043EC69CE3A19F6C10B97EEF576CCA89CFE43DC9C3F7EA` | [Verify SHA-256 on VirusTotal](https://www.virustotal.com/gui/file/f43cf295a6a04307e7043ec69ce3a19f6c10b97eef576cca89cfe43dc9c3f7ea) |
+| **`v1.3.0`** *(Latest)* | **macOS Apple Silicon (`arm64`)** | [`GGSP_1.3.0_macos-arm64.dmg`](https://github.com/T77GHOIB/ggsp/releases/download/v1.3.0/GGSP_1.3.0_macos-arm64.dmg) | `10,401,116` bytes (`9.92 MiB`) | `1639A085BAB8DDA695B664FDCA37A300473CC6735F8CD970F121B1BE4F57750B` | [Verify SHA-256 on VirusTotal](https://www.virustotal.com/gui/file/1639a085bab8dda695b664fdca37a300473cc6735f8cd970f121b1be4f57750b) |
+| **`v1.3.0`** | **Checksums** | [`SHA256SUMS.txt`](https://github.com/T77GHOIB/ggsp/releases/download/v1.3.0/SHA256SUMS.txt) | `180` bytes | — | — |
 
 Verify locally before running:
 
@@ -66,34 +77,11 @@ Get-FileHash .\gemini-web-proxy.exe -Algorithm SHA256
 
 ```bash
 # macOS (Terminal)
-shasum -a 256 GGSP_1.2.0_macos-arm64.dmg
+shasum -a 256 GGSP_1.3.0_macos-arm64.dmg
 ```
 
 > [!NOTE]
-> Both `v1.2.0` artifacts are compiled natively in release mode via **Rust + Tauri v2** and verified clean on VirusTotal (`0 / 68` security vendors for Windows x64 `gemini-web-proxy.exe`, `0 / 60` security vendors for macOS `arm64` `GGSP_1.2.0_macos-arm64.dmg`). Always confirm your local SHA-256 matches [`SHA256SUMS.txt`](SHA256SUMS.txt).
-
-<div align="center">
-
-<table>
-  <tr>
-    <th align="center">Windows x64 — <code>0 / 68</code> Clean (<a href="https://www.virustotal.com/gui/file/958c50d974da4a3809b46b738c2772134e713e04d648c46a4ad1e3ebd1b6eb45">View VirusTotal Report</a>)</th>
-    <th align="center">macOS Apple Silicon <code>arm64</code> — <code>0 / 60</code> Clean (<a href="https://www.virustotal.com/gui/file/8ef247f7320364d266d9e8a783abf888b9e98dac5ae9ccfa4ebe728a57424ae5">View VirusTotal Report</a>)</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://www.virustotal.com/gui/file/958c50d974da4a3809b46b738c2772134e713e04d648c46a4ad1e3ebd1b6eb45">
-        <img src="./assets/virustotal-win64-v1.2.0.png" alt="VirusTotal Report Win64 0/68 Clean" width="100%" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://www.virustotal.com/gui/file/8ef247f7320364d266d9e8a783abf888b9e98dac5ae9ccfa4ebe728a57424ae5">
-        <img src="./assets/virustotal-macos-arm64-v1.2.0.png" alt="VirusTotal Report macOS arm64 0/60 Clean" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-</div>
+> Both `v1.3.0` artifacts are compiled natively in release mode via **Rust + Tauri v2** (with remapped build paths so zero host-local paths survive inside the shipped binaries) and verified via offline Rust unit suites (`94/94` tests, `0` Clippy warnings across Windows x64 and macOS `aarch64-apple-darwin`) plus `--smoke-test`. Always confirm your local SHA-256 matches [`SHA256SUMS.txt`](SHA256SUMS.txt).
 
 ---
 
@@ -101,30 +89,24 @@ shasum -a 256 GGSP_1.2.0_macos-arm64.dmg
 
 | Module | What It Does | Highlights |
 | :--- | :--- | :--- |
-| **🧠 Dual-Tier Stealth Transport** | Routes turns through authentic headless Chrome CDP or pure-Rust HTTP/2 | Configurable `auto` / `cdp` / `http` modes, BotGuard attestation, unified `reqwest` `rustls` fallback, deterministic HTTP/2 `RST_STREAM` cancellation |
-| **🔗 Stateful Multi-Turn Delta (`v1.2.0`)** | Resumes active conversations incrementally instead of resending history | SHA-256 prefix matching (`LRU 4`, `1800s` TTL, max `50` turns), HTTP `ChatSession` (`cid`/`rid`/`rcid`), CDP in-place `/app/<cid>` tab reuse, auto stateless fallback |
-| **💎 Dynamic Custom Gem (`v1.2.0`)** | Offloads system prompts & tool schemas into a SHA-256 cached Custom Gem | Uses `CNgdBe` / `oMH3Zd` / `kHv0Vd`, never modifies global Saved Info/Memory, automatic `1800s` inline cooldown circuit-breaker if restricted or `> 16,000` chars |
-| **📎 `.txt` Long-Context Fallback (`v1.2.0`)** | Prevents editor DOM freezes and oversized `f.req` stalls in stateless mode | Splits prompts above threshold (default `20,000` chars, UI-configurable `>= 1,000`) into `conversation_context.txt` staged cleanly after any Vision images |
-| **🛠️ Agentic Tool & Stall Engine** | Streams reliable OpenAI tool calls for coding agents like Goose & Cline | `<tool_call>` SSE holdback w/ inline-backtick guard, hallucinated turn cutoff, MCP suffix normalization, JSON repair, 3-tier 1M compaction, `hNvQHb` recovery probes |
-| **👁️ Native 4K Vision Pipeline** | Forwards multi-image screenshots cleanly across CDP and HTTP turns | `64 MB` proxy body limit, up to 4 images (`<= 10 MB` each), SHA-256 deduplication cache (`30 min` TTL), CDP paste tracking, `[cite: <filename>]` mapping |
-| **🦢 1-Click Goose & Tailscale QR** | Configures Goose Desktop & Web UI for local or private mobile control | 6 launch modes, custom provider injection (`gemini_web_pro`), per-model `supports_vision: true`, private `100.x.x.x` QR pairing, opt-in Tailscale Serve HTTPS |
-| **📊 Live Quota, Accounts & Logs UI** | Real-time telemetry, multi-profile management & redacted log inspection | 5-hour & weekly quota cards, **Anti-Stall Engine** pills (`Delta`, `Gem`, `Txt`), 3-level reasoning effort, `VISION`/`CDP` filters, smart auto-scroll & `.txt` export |
+| **🧠 Dual-Tier Stealth Transport** | Routes turns through authentic headless Chrome CDP or pure-Rust HTTP/2 | Configurable `auto` / `cdp` / `http` modes, BotGuard real-UA launch, silent startup CDP cookie auto-resync (single-Chrome reuse), HTTP/2 fallback |
+| **🔗 Stateful Multi-Turn Delta** | Resumes active conversations incrementally instead of resending history | SHA-256 prefix matching (`LRU 4`, `1800s` TTL, max `50` turns), in-place post-stop wind-down & tab reuse (`0` reloads), automatic stateless fallback |
+| **💎 Dynamic Gemini Web Skills** | Offloads system prompts & tool schemas to Gemini Web `/customize/skills` | `full` + `tools_only` fallback, cuts Turn-1 inline composer payload up to **85.7%**, never modifies global Saved Info/Memory, cooldown circuit-breaker |
+| **💬 Gemini Web Chat Manager** | Lists, searches, renames, and bulk-deletes Gemini Web chats from Studio | Live `MaZiqc` / `MUAZcd` / `GzXR5e` RPCs with isolated background CDP tab fallback, pinned filter, confirmation modal |
+| **📎 `.txt` Context Fallback** | Prevents editor DOM freezes and oversized `f.req` stalls in stateless mode | Splits prompts above threshold (default `20,000` chars, configurable `>= 1,000`) into `conversation_context.txt` staged after Vision images |
+| **🛠️ Hardened Tool & Stall Engine** | Streams reliable OpenAI tool calls for Goose, T3 Code, OpenCode & Cline | `Malformed function call:` Variants 1 & 2 rescue, 32-char boundary holdback, `<1 ms` disconnect abort, zero-retry on `429`/`AUTH_REQUIRED`, `<5 ms` local titles |
+| **👁️ Native 4K Vision Pipeline** | Forwards multi-image screenshots cleanly across CDP and HTTP turns | `64 MB` proxy body limit, up to 4 images (`<= 10 MB` each), SHA-256 upload dedup (`30 min` TTL), CDP paste tracking, `[cite: <filename>]` mapping |
+| **📊 Pro-NOC Studio & SQLite WAL** | Real-time ECharts telemetry, Doctor, Playground & persistent cache DB | Bundled `geminiwebproxy_cache.db`, 5h/Weekly quota cards, 1-Click Readiness Test, 1-Click Live CDP Self-Check, `LiveLogViewer`, Dark/Light + 5 Accents |
+| **🦢 Goose, T3 Code & Tailscale QR** | Non-clobbering multi-proxy harness sync + private mobile QR bridge | 6 Goose launch modes, opt-in global default toggle, scoped T3 Code cache refresh (`<id>.json` + `acp-model-options-<sha256>.json`), `100.x.x.x` QR |
 
 ---
 
-## 📸 Studio Showcase & Workspace Views
+## 💻 Fresh-Laptop Portability & Self-Healing Cache
 
-<p align="center">
-  <img src="./assets/dashboard-preview.png" alt="GGSP Dashboard and Quota Preview" width="100%" />
-</p>
-<p align="center">
-  <em>GGSP Studio Dashboard: Dual-tier CDP WebChannel telemetry, Anti-Stall Engine pills, 5-hour &amp; weekly quota windows, redacted Live Activity Feed, and Goose Web QR Bridge.</em>
-</p>
-
-1. **📊 Dashboard & Quota:** Displays server health, live **Transport Engine** (`CDP WebChannel` / `HTTP Fallback` / `HTTP StreamGenerate`), **Anti-Stall Engine** counters (`Delta`, `Gem`, `Txt`), non-secret API key length status, 5-hour & weekly quota windows, **Quick Connect**, **Goose Web QR Bridge**, and the last 7 redacted activity lines.
-2. **👤 Accounts & Profiles:** Manage multiple isolated Google AI Pro browser profiles (`--user-data-dir`) without touching Chrome/Edge's personal SQLite cookie store, stopping any active proxy session cleanly before opening a profile so `SingletonLock` collisions never happen.
-3. **⚙️ Model, Extensions & Goose:** Choose **Transport Engine** (`auto` / `cdp` / `http`), reasoning effort (`low` / `medium` / `high`), one of **6 Goose launch modes**, opt-in `tailscale serve`, and hot-synced **`v1.2.0` Anti-Stall & System Instructions** toggles + `.txt` threshold.
-4. **📜 Live Logs:** Inspect up to `1,000` live redacted log lines with `VISION` & `CDP` filter pills, manual scroll-up **`Auto-scroll: ON/OFF`** pause + **`Jump to Latest`**, clipboard copy actions, and full-session disk export (`proxy_lastrun.log` → `proxy_prevrun.log`).
+GGSP `v1.3.0` is built to run cleanly on any fresh Windows or macOS machine without manual setup:
+- **Zero External Database or Runtime Dependencies:** SQLite (`rusqlite` `bundled`) and TLS (`rustls`) are statically compiled into the binary — no Python, Node.js, or system `sqlite3.dll` required.
+- **Automatic First-Run Provisioning:** On first launch, GGSP creates its storage root automatically (`%APPDATA%\GeminiWebProxy` on Windows, `~/Library/Application Support/GeminiWebProxy` on macOS, or portable `./data/`) along with `bootstrap_config.json`, rotated logs, and `geminiwebproxy_cache.db`.
+- **Self-Healing SQLite WAL Cache:** If `geminiwebproxy_cache.db` is ever missing, corrupted, or placed on a read-only path, GGSP automatically recreates a fresh WAL database or falls back gracefully to in-memory SQLite (`:memory:`) with zero startup crash. The cache stores **only** non-secret telemetry metadata and discovery snapshots — never cookies, tokens, API keys, or raw prompts.
 
 ---
 
@@ -132,25 +114,26 @@ shasum -a 256 GGSP_1.2.0_macos-arm64.dmg
 
 ```mermaid
 flowchart LR
-    C["Client / Goose / IDE"] -->|"OpenAI HTTP / SSE (127.0.0.1:8000)"| P["Loopback Proxy Router (64 MB Limit)"]
-    P -->|"Hash Prefix & Threshold Check"| A["v1.2.0 Anti-Stall Engine (Delta / Gem / .txt)"]
+    C["Client / Goose / T3 Code / IDE"] -->|"OpenAI HTTP / SSE (127.0.0.1:8000)"| P["Loopback Proxy Router (64 MB Limit)"]
+    P -->|"Hash Prefix & Threshold Check"| A["Anti-Stall Engine (Delta / Skills / .txt)"]
     A -->|"Primary: auto or cdp"| CDP["Headless Chrome CDP Bridge (WebChannel)"]
     A -->|"Fallback or http mode"| HTTP["Pure-Rust HTTP/2 Client (rustls)"]
     CDP -->|"Allowlisted Hosts"| G["Gemini Web App"]
     HTTP -->|"Allowlisted Hosts + hNvQHb Probes"| G
-    G -->|"Frames + Vision / Tool Calls"| R["SSE Tool-Call Parser & Secret Redactor"]
+    G -->|"Frames + Vision / Tool Calls"| R["SSE Tool-Call Rescue & Secret Redactor"]
     R -->|"Redacted Stream + Usage"| C
+    P -.->|"Non-Secret Telemetry Metadata"| DB["Bundled SQLite WAL (geminiwebproxy_cache.db)"]
 ```
 
-1. **Stateful Multi-Turn Delta Sessions (`Delta`):** Hashes canonical message prefixes (`system + tools` & prior conversation turns). Matching continuations reuse the active HTTP `ChatSession` (`cid`/`rid`/`rcid`/`context_token`) or keep the CDP browser tab on `/app/<cid>` in place, transmitting only the newest user message or tool output. History edits, compaction, model/effort changes, guardrail refusals, or runtime errors reset cleanly to stateless full-prompt mode.
-2. **Dynamic Custom Gem System Instructions (`Gem`):** Keeps repetitive system prompts and tool schemas inside a single workspace-managed Custom Gem cached by SHA-256 hash, updating via `update_gem` only when definitions change. Never writes to global Gemini *Saved Info*, and drops back cleanly to inline system instructions via cooldown circuit-breaker if restricted or over size caps.
-3. **`.txt` Long-Context Attachment Fallback (`Txt`):** When forced into a stateless turn above `20,000` characters, GGSP moves the large flattened history into a temporary `conversation_context.txt` upload staged after any Vision images, preventing input DOM lag and massive form payloads while keeping image `[cite: 1..N]` indices intact.
+1. **Stateful Multi-Turn Delta Sessions (`Delta`):** Hashes canonical message prefixes (`system + tools` & prior conversation turns). Matching continuations reuse the active HTTP `ChatSession` or keep the CDP browser tab on `/app/<cid>` in place (with automatic in-place post-stop wind-down), transmitting only the newest user message or tool output.
+2. **Dynamic Gemini Web Skills (`Skills`):** Keeps repetitive system prompts and tool schemas inside a workspace-managed Gemini Web Skill (`/customize/skills`) cached by SHA-256 hash (`full` or `tools_only` fallback). Never modifies global Gemini *Saved Info*, and drops back cleanly to inline instructions via cooldown circuit-breaker if restricted.
+3. **`.txt` Long-Context Attachment Fallback (`Txt`):** When running stateless above `20,000` characters, GGSP moves the large flattened history into a temporary `conversation_context.txt` upload staged after any Vision images, preventing composer DOM lag while keeping `[cite: 1..N]` image indices intact.
 
 ---
 
-## 🦢 Goose Studio & Mobile Tailscale Orchestration
+## 🦢 Goose, T3 Code & Tailscale Orchestration
 
-Select your preferred workflow in **Model, Extensions & Goose** and click **Full Auto Launch**:
+Select your preferred workflow in **OpenAI Proxy & Harness** and click **Full Auto Launch**:
 
 | Launch Mode | Target Process & Network Bind | Best For |
 | :--- | :--- | :--- |
@@ -159,29 +142,31 @@ Select your preferred workflow in **Model, Extensions & Goose** and click **Full
 | **`web-tailscale`** | Binds strictly to private Tailnet IPv4 (`100.x.x.x`) + QR code *(optional opt-in `tailscale serve`)* | Controlling your PC agent securely from a phone or tablet |
 | **`desktop+web-local`** | Launches Goose Desktop + local Web Bridge together | Dual desktop + browser monitoring |
 | **`desktop+web-tailscale`** | Launches Goose Desktop + private Tailnet Web QR Bridge | Seamless desk-to-mobile handoff over private Tailscale VPN |
-| **`none`** | Runs the OpenAI-compatible proxy server only | Cursor, Cline, Continue, Open WebUI, or custom SDK scripts |
+| **`none`** | Runs the OpenAI-compatible proxy server only | T3 Code, OpenCode, Cursor, Cline, Continue, or custom SDK scripts |
 
 > [!IMPORTANT]
-> Remote web modes bind strictly to your private Tailscale VPN IP (`100.x.x.x`) or loopback (`127.0.0.1`). GGSP rejects `0.0.0.0` binds and **never** invokes `tailscale funnel` to expose your machine to the public internet.
+> Remote web modes bind strictly to your private Tailscale VPN IP (`100.x.x.x`) or loopback (`127.0.0.1`). GGSP rejects `0.0.0.0` binds and **never** invokes `tailscale funnel` to expose your machine to the public internet. Multi-proxy setups (e.g. parallel T3 Code Goose instances) are protected by non-clobbering sync and scoped cache invalidation.
 
 ---
 
-## 🔌 OpenAI API Compatibility & CLI Smoke Test
+## 🔌 OpenAI API Compatibility, `--headless` & `--smoke-test`
 
-Point **Goose**, **Cline**, **Continue**, **Open WebUI**, or any OpenAI SDK client to:
+Point **Goose**, **T3 Code**, **OpenCode**, **Cline**, **Continue**, or any OpenAI SDK client to:
 
 ```text
-Base URL  : http://127.0.0.1:8000/v1
-API Key   : <Your Local Proxy API Key shown in GGSP Dashboard>
-Endpoints : GET /v1/models | POST /v1/chat/completions | GET /health | POST /admin/shutdown
+Base URL   : http://127.0.0.1:8000/v1
+Web Studio : http://127.0.0.1:8000/ui/
+API Key    : <Your Local Proxy API Key shown in GGSP Studio>
+Endpoints  : GET /v1/models | POST /v1/chat/completions | GET /health | POST /admin/shutdown
 ```
 
-- **`GET /health`** reports `"version": "1.2.0"`, active transport state (`transport_mode`, `active_transport`, `cdp_bridge_active`), and live anti-stall telemetry counters (`stateful_delta_hits`, `stateful_fallbacks`, `custom_gem_status`, `txt_context_fallbacks_used`).
-- **`--smoke-test` Headless Verification:** Boots the local proxy cleanly, verifies `/health`, enforces fail-closed `401` on unauthorized `/v1/models`, checks `<5 ms` local title generation, and shuts down gracefully without opening a GUI:
+- **`GET /health`** reports `"version": "1.3.0"`, active transport state (`transport_mode`, `active_transport`, `cdp_bridge_active`), masked account email, SQLite WAL cache status, and live anti-stall telemetry counters (`stateful_delta_hits`, `stateful_fallbacks`, `custom_gem_status`, `txt_context_fallbacks_used`).
+- **`--headless` CLI Mode:** Boots the local proxy, CDP bridge, and loopback Web Studio API without opening a native desktop window (ideal for background daemon or remote T3 Code workflows).
+- **`--smoke-test` Verification:** Boots the local proxy cleanly, verifies `/health`, enforces fail-closed `401` on unauthorized `/v1/models`, checks `<5 ms` local title generation, and exits cleanly:
 
 ```powershell
 # Windows
-gemini-web-proxy.exe --smoke-test
+cmd /c ".\gemini-web-proxy.exe --smoke-test"
 ```
 
 ```bash
@@ -193,12 +178,12 @@ gemini-web-proxy.exe --smoke-test
 
 ## 🛡️ Security, OPSEC & Privacy Guarantees
 
-- **Strict Loopback Binding (`127.0.0.1` Only):** The OpenAI HTTP proxy refuses wildcard binds (`0.0.0.0`, `::`).
+- **Strict Loopback Binding (`127.0.0.1` Only):** Both the OpenAI HTTP proxy and CSRF-guarded Studio API refuse wildcard (`0.0.0.0`, `::`) and non-loopback peer connections.
 - **Outbound Host Allowlist Firewall:** Validates every outbound request and HTTP redirect hop against official Google domains and loopback before leaving the process.
-- **Zero Personal Browser SQLite Scraping:** Uses dedicated isolated Chrome/Edge profiles (`--user-data-dir`) and loopback-only CDP WebSockets.
-- **User-Only File ACLs:** Locks down local `.env` session snapshots and Goose `secrets.yaml` using `icacls` (Windows) and `chmod 0600` (macOS).
-- **Automatic Runtime Secret Redaction:** Masks authentication cookies, bearer tokens, session/CSRF tokens, and API keys (`<REDACTED:len=N>`) across UI logs, `proxy_lastrun.log`, and exported `.txt` diagnostics.
-- **Binary-Only Distribution:** This repository distributes only verified compiled release binaries, documentation, and sanitized screenshots — zero bundled credentials, cookies, telemetry, or personal paths.
+- **Zero Personal Browser SQLite Scraping:** Uses dedicated isolated Chrome/Edge profiles (`--user-data-dir`) and loopback-only CDP WebSockets; Win32 Job Objects ensure only the exact spawned headless Chrome PID tree is terminated (never touching your personal browser).
+- **User-Only File ACLs:** Locks down local `.env` session snapshots, profile folders, and Goose `secrets.yaml` using `icacls` (Windows) and `chmod 0600` / `0700` (macOS).
+- **Automatic Runtime Secret Redaction & Email Masking:** Masks authentication cookies, bearer tokens, `SNlM0e`/`at` tokens, API keys (`<REDACTED:len=N>`), and account emails (`ab***@gmail.com`) across UI logs, `proxy_lastrun.log`, `/health`, and diagnostics.
+- **Binary-Only Distribution:** This repository distributes only verified compiled release binaries, checksums, and documentation — zero source code, bundled credentials, cookies, telemetry, or personal paths.
 
 ---
 
